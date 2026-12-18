@@ -22,7 +22,7 @@
 
 🤖 Currently building Machine Learning projects focused on real-world problem solving  
 🚢 Recently developed **ShipSense**, working with predictive modeling and deployment  
-🎓 B.Tech CSE student @ MBIT Vallabh Vidyanagar (3rd Year - 8.81 CGPA) with Diploma background  
+🎓 B.Tech CSE student @ MBIT Vallabh Vidyanagar (3rd Year - 8.92 CGPA) with Diploma background  
 🌱 Learning Data Analytics, Machine Learning frameworks, and working with Python-based tools  
 📊 Exploring how data can be used to build practical and efficient systems  
 💻 Previously worked with web and mobile technologies across frontend, backend, and databases  
